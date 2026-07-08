@@ -1,5 +1,10 @@
+import "./App.css";
 function App() {
-  return <></>;
+  return (
+    <main className="h-screen w-full bg-gray-950 flex gap-4 p-4">
+      <aside className="h-full w-1/4 rounded-lg bg-amber-50"></aside>
+      <section className="h-full w-3/4 rounded-lg bg-neutral-800"></section>
+    </main>
+  );
 }
-
 export default App;
